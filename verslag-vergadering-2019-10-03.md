@@ -75,7 +75,8 @@ State van het veld kan veranderen en daar moet het programma kunnen mee omgaan
 
 
 ### Interne interfaces
-Eerst leggen we structuur vast, zie 12ul_diagram.png in ~12urenloop: https://mattermost.zeus.gent/zeus/pl/h7hkpyoep3ftmkucisrjwtyt4r
+Eerst leggen we structuur vast, zie 12ul_diagram.png in ~12urenloop: 
+https://github.com/12urenloop/docs.12urenloop/blob/master/19-20/12ul_diagram.png
 
 Minimaal bericht van beacon naar logic
 - beacon
