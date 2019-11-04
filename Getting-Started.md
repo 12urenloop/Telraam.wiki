@@ -31,6 +31,25 @@ sudo pacman -Sy gradle
 ### Windows
 We can't really do better than the official installation instructions, so just follow this [guide][gradle_win]
 
+## Postgres database
+
+### Arch Linux
+
+Install the `postgresql` package
+```bash
+sudo systemctl start postgresql.service
+createdb telraam_dev
+sudo -iu postgres
+psql
+
+>>> CREATE USER telraam_user WITH PASSWORD 'iAMs00perSecrEET';
+>>> GRANT ALL PRIVILEGES ON DATABASE telraam_dev to telraam_user;
+```
+
+### Windows
+There is a prepackaged postgres installation by EDB which you can find [here][postres_win]
+
+
 # Setting up your development environment
 
 Below you can find setup instructions for the most common editors. Following these is not
