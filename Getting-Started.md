@@ -33,6 +33,8 @@ We can't really do better than the official installation instructions, so just f
 
 ## Postgres database
 
+To run development of the application you will need a working and preconfigured postgres instance.
+
 ### Arch Linux
 
 Install the `postgresql` package
@@ -47,7 +49,7 @@ psql
 ```
 
 ### Windows
-There is a prepackaged postgres installation by EDB which you can find [here][postres_win]
+There is a prepackaged postgres installation by EDB which you can find [here][postgres_win]
 
 
 # Setting up your development environment
@@ -87,3 +89,4 @@ Just search for it in the Plugin interface.
 
 [openjdk_win]: https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot#x64_win
 [gradle_win]: https://gradle.org/install/
+[postgres_win]: https://www.enterprisedb.com/edb-docs/d/postgresql/installation-getting-started/installation-guide-installers/12/PostgreSQL_Installation_Guide.1.07.html#
