@@ -39,9 +39,12 @@ To run development of the application you will need a working and preconfigured 
 
 Install the `postgresql` package
 ```bash
-sudo systemctl start postgresql.service
-createdb telraam_dev
 sudo -iu postgres
+initdb --locale en_US.UTF-8 -D '/var/lib/postgres/data'
+exit
+sudo systemctl start postgresql.service
+sudo -iu postgres
+createdb telraam_dev
 psql
 
 >>> CREATE USER telraam_user WITH PASSWORD 'iAMs00perSecrEET';
