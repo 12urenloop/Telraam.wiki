@@ -18,3 +18,4 @@ Also consider trying out TDD: if you have trouble testing your code, it may just
 TDD is a huge help in avoiding this, but it does require a drastic change to your workflow if you are not used to it.
 
 [tdd]: https://en.wikipedia.org/wiki/Test-driven_development
+[tguide]: https://github.com/12urenloop/Telraam/wiki/Testing
