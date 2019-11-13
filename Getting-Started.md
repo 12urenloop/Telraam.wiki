@@ -18,18 +18,17 @@ is downloading the following [installer][openjdk_win] and running it:
 
 ## Gradle
 
-Unless you are using Intellij as your IDE (see below), you will need Gradle to build and run the project. 
->TIP: It's not a bad idea to install gradle even if you are using Intellij, as you might want to run the project from the commandline without opening up your IDE.
+Just use the gradle wrapper script (see below) to run the commands. It will install the appropriate gradle version automatically.
 
-Simply using the latest version should be fine. 
-
-### Arch Linux
+### Linux
 ```bash
-sudo pacman -Sy gradle
+./gradlew run
 ```
 
 ### Windows
-We can't really do better than the official installation instructions, so just follow this [guide][gradle_win]
+```
+.\gradlew.bat run
+```
 
 ## Postgres database
 
