@@ -22,7 +22,7 @@ Just use the gradle wrapper script (see below) to run the commands. It will inst
 
 ### Linux
 ```bash
-./gradlew run
+./gradlew rundev
 ```
 
 ### Windows
