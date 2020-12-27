@@ -7,8 +7,8 @@ Before you do anything else, you should make sure `openjdk-11` is installed and 
 ### Arch Linux
 
 ```bash
-sudo pacman -Sy jdk11-openjdk
-sudo archlinux-java set java-11-openjdk
+sudo pacman -Sy jdk-openjdk
+sudo archlinux-java set java-14-openjdk
 ```
 
 ### Windows
@@ -27,7 +27,7 @@ Just use the gradle wrapper script (see below) to run the commands. It will inst
 
 ### Windows
 ```
-.\gradlew.bat run
+.\gradlew.bat rundev
 ```
 
 ## Postgres database
@@ -89,6 +89,6 @@ Just search for it in the Plugin interface.
   
 
 
-[openjdk_win]: https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot#x64_win
+[openjdk_win]: https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot
 [gradle_win]: https://gradle.org/install/
-[postgres_win]: https://www.enterprisedb.com/edb-docs/d/postgresql/installation-getting-started/installation-guide-installers/12/PostgreSQL_Installation_Guide.1.07.html#
+[postgres_win]: https://www.enterprisedb.com/edb-docs/d/postgresql/installation-getting-started/installation-guide/13.0/index.html
