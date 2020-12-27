@@ -2,7 +2,7 @@
 
 ## Openjdk-11
 
-Before you do anything else, you should make sure `openjdk-11` is installed and configured:
+Before you do anything else, you should make sure `openjdk-14` is installed and configured:
 
 ### Arch Linux
 
