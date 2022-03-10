@@ -53,6 +53,8 @@ psql
 ### Windows
 There is a prepackaged postgres installation by EDB which you can find [here][postgres_win]
 
+### Migrations
+Run the gradle task to apply the migrations
 
 # Setting up your development environment
 
