@@ -1,14 +1,14 @@
 # Core dependencies
 
-## Openjdk-11
+## Openjdk-17
 
-Before you do anything else, you should make sure `openjdk-14` is installed and configured:
+Before you do anything else, you should make sure `openjdk-17` is installed and configured:
 
 ### Arch Linux
 
 ```bash
 sudo pacman -Sy jdk-openjdk
-sudo archlinux-java set java-14-openjdk
+sudo archlinux-java set java-17-openjdk
 ```
 
 ### Windows
@@ -89,6 +89,6 @@ Just search for it in the Plugin interface.
   
 
 
-[openjdk_win]: https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot
+[openjdk_win]: https://adoptopenjdk.net/releases.html?variant=openjdk16&jvmVariant=hotspot
 [gradle_win]: https://gradle.org/install/
 [postgres_win]: https://www.enterprisedb.com/edb-docs/d/postgresql/installation-getting-started/installation-guide/13.0/index.html
