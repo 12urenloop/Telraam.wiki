@@ -9,3 +9,9 @@ To create a dump that can be quickly restored use the following command:
 ```sh
 pg_dump -U telraam_user -d telraam_dev --inserts --rows-per-insert=2000 -Ft -f dump.sql
 ```
+
+Restoring can be done with (Make sure you work with a clean database):
+
+```sh
+pg_restore -U telraam_user -d telraam_dev telraam.sql --disable-triggers
+```
