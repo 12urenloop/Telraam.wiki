@@ -13,5 +13,5 @@ pg_dump -U telraam_user -d telraam_dev --inserts --rows-per-insert=2000 -Ft -f d
 Restoring can be done with (Make sure you work with a clean database):
 
 ```sh
-pg_restore -U telraam_user -d telraam_dev telraam.sql --disable-triggers
+pg_restore -U telraam_user -d telraam_dev dump.sql --disable-triggers
 ```
