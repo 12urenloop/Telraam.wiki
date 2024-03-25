@@ -46,6 +46,7 @@ sudo -iu postgres
 createdb telraam_dev
 psql
 
+>>> \c telraam_dev
 >>> CREATE USER telraam_user WITH PASSWORD 'iAMs00perSecrEET';
 >>> GRANT ALL PRIVILEGES ON DATABASE telraam_dev to telraam_user;
 # If you your postgres version is >15 you should also run following command (You can find your current version with: postgres -V):
