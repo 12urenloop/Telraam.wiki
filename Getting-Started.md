@@ -34,6 +34,27 @@ Just use the gradle wrapper script (see below) to run the commands. It will inst
 
 To run development of the application you will need a working and preconfigured postgres instance.
 
+### Docker Compose
+
+```yml
+services:
+  postgres:
+    image: postgres
+    environment:
+      POSTGRES_DB: telraam_dev
+      POSTGRES_USER: ${POSTGRES_USER:-telraam_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-iAMs00perSecrEET}
+      PGDATA: /data/postgres
+    volumes:
+      - postgres:/data/postgres
+    ports:
+      - "5432:5432"
+    restart: on-failure
+
+volumes:
+  postgres:
+```
+
 ### Arch Linux
 
 Install the `postgresql` package
